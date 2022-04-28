@@ -13,9 +13,9 @@ Religions are one of Alkebulan's two main ways to distinguish different populati
 | GetReligionDesc | `[?global.<token>.GetReligionDesc]` | Catholicism is a Christian religion... | Outputs Religion's Description |
 | GetReligionFamily | `[?global.<token>.GetReligionFamily]` | Christian | Outputs Religion's Family/Group |
 | GetReligionFamilyList | `[?global.<token>.GetReligionFamilyList]` | - Catholicism\n - Protestantism\n - Orthodoxy... | Outputs Names of all Religions in same Religion Family |
-| GetReligionIcon | `[?global.<token>.GetReligionIcon]` |  | Outputs Religion's Icon (32x32) |
-| GetReligionIdeaIcon | `[?global.<token>.GetReligionIdeaIcon]` |  | Outputs Religion's Icon (64x64) |
-| GetReligionTextIcon | `[?global.<token>.GetReligionTextIcon]` |  | Outputs Religion's TextIcon (20x20) |
+| GetReligionIcon | `[?global.<token>.GetReligionIcon]` | ![Catholicism](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_catholic32.png?raw=true) | Outputs Religion's Icon (32x32) |
+| GetReligionIdeaIcon | `[?global.<token>.GetReligionIdeaIcon]` | ![Catholicism](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_catholicism64.png?raw=true) | Outputs Religion's Icon (64x64) |
+| GetReligionTextIcon | `[?global.<token>.GetReligionTextIcon]` | ![Catholicism](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_catholicism20.png?raw=true) | Outputs Religion's TextIcon (20x20) |
 | GetReligionNameWithTextIcon | `[?global.<token>.GetReligionNameWithTextIcon]` |  | Outputs Religion's Name and Text-Icon |
 
 
@@ -26,7 +26,7 @@ Religions are one of Alkebulan's two main ways to distinguish different populati
 | religion_catholicism | Catholicism | Catholics | Christian |  |  | [Wikipedia](https://en.wikipedia.org/wiki/Catholic_Church) |
 | religion_protestantism | Protestantism | Protestants | Christian |  |  | [Wikipedia](https://en.wikipedia.org/wiki/Protestantism) |
 | religion_orthodoxy | Orthodoxy | Orthodox | Christian |  |  | [Wikipedia](https://en.wikipedia.org/wiki/Eastern_Orthodox_Church) |
-| religion_coptic | Coptic | Copts | Christian | ![Coptic](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_coptic.png?raw=true) |  | [Wikipedia](https://en.wikipedia.org/wiki/Coptic_Orthodox_Church) |
+| religion_coptic | Coptic | Copts | Christian | ![Coptic](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_coptic32.png?raw=true) |  | [Wikipedia](https://en.wikipedia.org/wiki/Coptic_Orthodox_Church) |
 | religion_armenian | Armenian | Armenians | Christian |  |  | [Wikipedia](https://en.wikipedia.org/wiki/Armenian_Apostolic_Church) |
 | religion_sunni | Sunni | Sunnis | Islamic |  |  | [Wikipedia](https://en.wikipedia.org/wiki/Sunni_Islam) |
 | religion_shia | Shia | Shiites | Islamic |  |  | [Wikipedia](https://en.wikipedia.org/wiki/Shia_Islam) |
