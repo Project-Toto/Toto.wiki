@@ -3,34 +3,26 @@ Religions and Languages are Alkebulan's two main ways to distinguish different p
 
 ### Religion List
 
-| Token | Name | Adjective | Icon | Color |
-| ------ | ------ | ------ | ------ | ------ |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-
-| ID | Localization | Token |
-| ------ | ------ | ------ |
-| 2 | Irreligious | irreligious |
-| 3 | Catholicism | catholicism |
-| 4 | Protestantism | protestantism |
-| 5 | Orthodox | eastern_orthodoxy |
-| 6 | Mormonism | mormonism |
-| 7 | Copticism | copticism |
-| 8 | Judaism | judaism |
-| 9 | Sunni | sunni |
-| 10 | Shia | shia |
-| 11 | Ibadi | ibadi |
-| 12 | Vajrayana | vajrayana |
-| 13 | Mahayana | mahayana |
-| 14 | Theravada | theravada |
-| 15 | Hinduism | hinduism |
-| 16 | Sikhism | sikhism |
-| 17 | Confucianism | confucianism |
-| 18 | Shintoism | shintoism |
-| 19 | Indigenous | indigenous |
-| 20 | African Folk | african_folk |
+| Token | Name | Adjective | Family | Icon | Color | Links |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| religion_catholicism | Catholicism | Catholics | Christian |  |  | [Wikipedia](https://en.wikipedia.org/wiki/Catholic_Church) |
+| religion_protestantism | Protestantism | Protestants | Christian |  |  |  |
+| religion_orthodoxy | Orthodoxy | Orthodox | Christian |  |  |  |
+| religion_coptic | Coptic | Copts | Christian | ![Coptic](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_coptic.png?raw=true) |  | [Wikipedia](https://en.wikipedia.org/wiki/Coptic_Orthodox_Church) |
+| religion_armenian | Armenian | Armenian | Christian |  |  |  |
+| religion_sunni | Sunni | Sunni | Islamic |  |  |  |
+| religion_shia |  |  |  |  |  |  |
+| religion_ibadi |  |  |  |  |  |  |
+| religion_druzism |  |  |  |  |  |  |
+| religion_judaism |  |  |  |  |  |  |
+| religion_yazidism |  |  |  |  |  |  |
+| religion_yarsanism |  |  |  |  |  |  |
+| religion_zoroastrianism |  |  |  |  |  |  |
+| religion_dogon |  |  |  |  |  |  |
+| religion_serer |  |  |  |  |  |  |
+| religion_abosom |  |  |  |  |  |  |
+| religion_vodun |  |  |  |  |  |  |
+| religion_isese |  |  |  |  |  |  |
+| religion_odinala |  |  |  |  |  |  |
+| religion_maguzanci |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
