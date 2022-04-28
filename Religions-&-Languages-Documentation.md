@@ -16,7 +16,7 @@ Religions are one of Alkebulan's two main ways to distinguish different populati
 | GetReligionTextIcon | `[?global.<token>.GetReligionTextIcon]` | ![Catholicism](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_catholicism20.png?raw=true) | Outputs Religion's TextIcon (20x20) |
 | GetReligionIcon | `[?global.<token>.GetReligionIcon]` | ![Catholicism](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_catholicism32.png?raw=true) | Outputs Religion's Icon (32x32) |
 | GetReligionIdeaIcon | `[?global.<token>.GetReligionIdeaIcon]` | ![Catholicism](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_catholicism64.png?raw=true) | Outputs Religion's Icon (64x64) |
-| GetReligionNameWithTextIcon | `[?global.<token>.GetReligionNameWithTextIcon]` |  | Outputs Religion's Name and Text-Icon |
+| GetReligionNameWithTextIcon | `[?global.<token>.GetReligionNameWithTextIcon]` | ![Catholicism](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_catholicism20.png?raw=true) Catholicism | Outputs Religion's Name and Text-Icon (It looks better in game, trust me) |
 
 
 ### Religion List
