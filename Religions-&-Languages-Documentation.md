@@ -1,5 +1,21 @@
 Religions and Languages are Alkebulan's two main ways to distinguish different population demographics within a country and/or region. 
 
+## Religions
+Religions are one of Alkebulan's two main ways to distinguish different population demographics. Specifically, religions heavily affect Population Unrest, Happiness and Autonomy.
+
+### Religion Commands
+
+### Religion Localization
+| Suffix | Code | Example | Effect |
+| ------ | ------ | ------ | ------ |
+| GetReligionName | `[?global.<token>.GetReligionName]` | Catholicism | Outputs Religion's Name |
+| GetReligionAdj | `[?global.<token>.GetReligionAdj]` | Catholics | Outputs Religion's Adjective/Denonym |
+| GetReligionDesc | `[?global.<token>.GetReligionDesc` | Catholicism is a Christian religion... | Outputs Religion's Description |
+| GetReligionIcon | `[?global.<token>.GetReligionIcon` |  | Outputs Religion's Icon (32x32) |
+| GetReligionIdeaIcon | `[?global.<token>.GetReligionIdeaIcon]` |  | Outputs Religion's Icon (64x64) |
+| GetReligionTextIcon | `[?global.<token>.GetReligionTextIcon` |  | Outputs Religion's TextIcon (20x20) |
+| GetReligionNameWithTextIcon | `[?global.<token>.GetReligionNameWithTextIcon]` |  | Outputs Religion's Name and Text-Icon |
+
 
 ### Religion List
 
