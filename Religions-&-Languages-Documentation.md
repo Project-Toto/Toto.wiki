@@ -13,9 +13,9 @@ Religions are one of Alkebulan's two main ways to distinguish different populati
 | GetReligionDesc | `[?global.<token>.GetReligionDesc]` | Catholicism is a Christian religion... | Outputs Religion's Description |
 | GetReligionFamily | `[?global.<token>.GetReligionFamily]` | Christian | Outputs Religion's Family/Group |
 | GetReligionFamilyList | `[?global.<token>.GetReligionFamilyList]` | - Catholicism\n - Protestantism\n - Orthodoxy... | Outputs Names of all Religions in same Religion Family |
+| GetReligionTextIcon | `[?global.<token>.GetReligionTextIcon]` | ![Catholicism](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_catholicism20.png?raw=true) | Outputs Religion's TextIcon (20x20) |
 | GetReligionIcon | `[?global.<token>.GetReligionIcon]` | ![Catholicism](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_catholicism32.png?raw=true) | Outputs Religion's Icon (32x32) |
 | GetReligionIdeaIcon | `[?global.<token>.GetReligionIdeaIcon]` | ![Catholicism](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_catholicism64.png?raw=true) | Outputs Religion's Icon (64x64) |
-| GetReligionTextIcon | `[?global.<token>.GetReligionTextIcon]` | ![Catholicism](https://github.com/Project-Toto/Toto/blob/main/gfx/religions/religion_catholicism20.png?raw=true) | Outputs Religion's TextIcon (20x20) |
 | GetReligionNameWithTextIcon | `[?global.<token>.GetReligionNameWithTextIcon]` |  | Outputs Religion's Name and Text-Icon |
 
 
